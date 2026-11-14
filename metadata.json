@@ -1,0 +1,6 @@
+{
+  "name": "LMDmax Performance",
+  "description": "Follow-up Action Management MVP for operations managers to review Safety, Team, and Quality KPIs, inspect issues, assign follow-up actions, and track closure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
